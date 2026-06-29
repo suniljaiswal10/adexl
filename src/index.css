@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.container{width: 90%; margin: auto;}
+
+.link:hover{color: #ff5252;}
